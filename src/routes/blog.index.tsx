@@ -7,12 +7,12 @@ import blog3 from "@/assets/blog-3.jpg";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
-      { title: "Blog — Insights from GenDigify" },
+      { title: "Blog  Insights from GenDigify" },
       { name: "description", content: "Articles, tutorials and case studies on web development, design, e-commerce and SEO from the GenDigify team." },
-      { property: "og:title", content: "Blog — GenDigify" },
+      { property: "og:title", content: "Blog  GenDigify" },
       { property: "og:description", content: "Articles, tutorials and case studies on modern web development." },
       { property: "og:image", content: blog1 },
-      { property: "og:image:alt", content: "GenDigify blog — web development insights" },
+      { property: "og:image:alt", content: "GenDigify blog  web development insights" },
       { name: "twitter:image", content: blog1 },
     ],
   }),
@@ -26,7 +26,7 @@ const posts = [
     category: "SEO",
     date: "May 10, 2026",
     read: "12 min",
-    excerpt: "Crawl budget, structured data, CWV, JS rendering, and privacy—what to audit this quarter.",
+    excerpt: "Crawl budget, structured data, CWV, JS rendering, and privacywhat to audit this quarter.",
     to: "/blog/technical-seo-checklist-2026",
   },
   {
@@ -35,7 +35,7 @@ const posts = [
     category: "E-commerce",
     date: "May 8, 2026",
     read: "9 min",
-    excerpt: "When the platform helps you and when a custom build pays off—plus the headless middle path.",
+    excerpt: "When the platform helps you and when a custom build pays offplus the headless middle path.",
     to: "/blog/shopify-vs-custom-ecommerce",
   },
   {
@@ -53,7 +53,7 @@ const posts = [
     category: "WordPress",
     date: "May 4, 2026",
     read: "9 min",
-    excerpt: "Omnichannel, performance, previews, plugins—and when to stay monolith or go hybrid.",
+    excerpt: "Omnichannel, performance, previews, pluginsand when to stay monolith or go hybrid.",
     to: "/blog/headless-wordpress-when-it-makes-sense",
   },
   {
@@ -62,7 +62,7 @@ const posts = [
     category: "Development",
     date: "Apr 18, 2026",
     read: "6 min",
-    excerpt: "From edge-rendered apps to AI-assisted dev workflows — here's what's shaping the web.",
+    excerpt: "From edge-rendered apps to AI-assisted dev workflows  here's what's shaping the web.",
     to: "/blog/modern-web-development-trends-2026",
   },
   {
@@ -80,18 +80,17 @@ function BlogPage() {
   return (
     <>
       <section className="bg-gradient-hero">
-        <div className="mx-auto max-w-5xl px-6 py-20 text-center md:py-28">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Blog</span>
-          <h1 className="mt-3 text-5xl font-bold md:text-6xl">
+        <div className="mx-auto max-w-5xl px-6 section-hero text-center">
+          <h1 className="text-4xl font-bold md:text-5xl">
             Insights, ideas & <span className="text-gradient">how-tos</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
-            Practical articles on web development, design, e-commerce and growth — written by our team.
+            Practical articles on web development, design, e-commerce and growth  written by our team.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20">
+      <section className="section-body mx-auto max-w-7xl px-6">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {posts.map((p) => (
             <article key={p.to} className="h-full">
@@ -112,7 +111,7 @@ function BlogPage() {
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <span className="inline-flex w-fit rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">{p.category}</span>
-                  <h3 className="mt-3 text-lg font-semibold leading-snug text-foreground transition-smooth group-hover:text-primary">{p.title}</h3>
+                  <h3 className="mt-3 text-base font-semibold leading-snug text-foreground transition-smooth group-hover:text-primary">{p.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{p.excerpt}</p>
                   <div className="mt-4 flex items-center gap-4 text-xs text-muted-foreground">
                     <span className="flex items-center gap-1">

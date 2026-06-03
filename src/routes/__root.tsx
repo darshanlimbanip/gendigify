@@ -8,8 +8,8 @@ function NotFoundComponent() {
     <SiteLayout>
       <div className="flex min-h-[60vh] items-center justify-center px-4">
         <div className="max-w-md text-center">
-          <h1 className="text-7xl font-bold text-gradient">404</h1>
-          <h2 className="mt-4 text-xl font-semibold">Page not found</h2>
+          <h1 className="text-6xl font-bold text-gradient">404</h1>
+          <h2 className="mt-4 text-lg font-semibold">Page not found</h2>
           <p className="mt-2 text-sm text-muted-foreground">
             The page you're looking for doesn't exist or has been moved.
           </p>
@@ -32,12 +32,12 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "GenDigify — IT & Digital Marketing Agency" },
+      { title: "GenDigify IT & Digital Marketing Agency" },
       { name: "description", content: "GenDigify builds fast, beautiful websites, web apps, e-commerce stores and SEO-driven experiences for ambitious brands." },
       { name: "author", content: "GenDigify" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: defaultOgImage },
-      { property: "og:image:alt", content: "GenDigify — digital agency hero illustration" },
+      { property: "og:image:alt", content: "GenDigify digital agency hero illustration" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: defaultOgImage },
     ],

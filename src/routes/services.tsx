@@ -13,9 +13,9 @@ import seoImg from "@/assets/service-seo.jpg";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — GenDigify Web Development & Digital Marketing Agency" },
+      { title: "Services  GenDigify Web Development & Digital Marketing Agency" },
       { name: "description", content: "Web development, web apps, e-commerce, Shopify, WordPress plus social media, Meta Ads and Google Ads from GenDigify." },
-      { property: "og:title", content: "Services — GenDigify" },
+      { property: "og:title", content: "Services  GenDigify" },
       { property: "og:description", content: "Full-service development & digital marketing for ambitious brands." },
       { property: "og:image", content: webImg },
       { property: "og:image:alt", content: "GenDigify web development services" },
@@ -71,7 +71,7 @@ function ServiceCard({ s }: { s: ServiceItem }) {
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-primary text-primary-foreground">
             <s.Icon className="h-5 w-5" />
           </div>
-          <h3 className="text-xl font-semibold">{s.title}</h3>
+          <h3 className="text-lg font-semibold">{s.title}</h3>
         </div>
         <p className="mt-3 text-sm text-muted-foreground">{s.desc}</p>
         <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">
@@ -86,21 +86,19 @@ function ServicesPage() {
   return (
     <>
       <section className="bg-gradient-hero">
-        <div className="mx-auto max-w-5xl px-6 py-20 text-center md:py-28">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Services</span>
-          <h1 className="mt-3 text-5xl font-bold md:text-6xl">
+        <div className="mx-auto max-w-5xl px-6 section-hero text-center">
+          <h1 className="text-4xl font-bold md:text-5xl">
             Everything you need to <span className="text-gradient">launch & grow</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
-            From a brochure site to a complex platform — and the marketing engine to grow it — our team handles design, build and growth under one roof.
+            From a brochure site to a complex platform  and the marketing engine to grow it  our team handles design, build and growth under one roof.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20">
+      <section className="section-body mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Development Services</span>
-          <h2 className="mt-3 text-3xl font-bold md:text-4xl">Build something brilliant</h2>
+          <h2 className="text-2xl font-bold md:text-3xl">Build something brilliant</h2>
         </div>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {developmentServices.map((s) => <ServiceCard key={s.title} s={s} />)}
@@ -108,10 +106,9 @@ function ServicesPage() {
       </section>
 
       <section className="bg-gradient-soft">
-        <div className="mx-auto max-w-7xl px-6 py-20">
+        <div className="section-body mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-sm font-semibold uppercase tracking-wider text-primary">Digital Marketing</span>
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">Reach the right customers</h2>
+            <h2 className="text-2xl font-bold md:text-3xl">Reach the right customers</h2>
           </div>
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {marketingServices.map((s) => <ServiceCard key={s.title} s={s} />)}

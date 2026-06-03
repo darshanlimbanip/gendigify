@@ -6,7 +6,7 @@ export const Route = createFileRoute("/blog/increase-ecommerce-conversions-by-40
   head: () => ({
     meta: [
       { title: "How to Increase E-commerce Conversions by 40% (Without More Traffic)" },
-      { name: "description", content: "A 7-step roadmap to turn your existing visitors into buyers — micro-commits, social proof, trust layers, abandoned-cart flows, mobile optimization and post-purchase upsells." },
+      { name: "description", content: "A 7-step roadmap to turn your existing visitors into buyers  micro-commits, social proof, trust layers, abandoned-cart flows, mobile optimization and post-purchase upsells." },
       { property: "og:title", content: "How to Increase E-commerce Conversions by 40%" },
       { property: "og:description", content: "Practical UX, copy and trust tactics to lift conversion rates without spending more on ads." },
       { property: "og:image", content: blog2 },
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/blog/increase-ecommerce-conversions-by-40
 
 function BlogPostPage() {
   return (
-    <article className="mx-auto max-w-3xl px-6 py-16 md:py-24">
+    <article className="section-body mx-auto max-w-3xl px-6">
       <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-primary">
         <ArrowLeft className="h-4 w-4" /> Back to blog
       </Link>
@@ -27,7 +27,7 @@ function BlogPostPage() {
         <span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
           E-commerce
         </span>
-        <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">
+        <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
           How to Increase E-commerce Conversions by 40% (Without More Traffic)
         </h1>
         <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
@@ -42,14 +42,14 @@ function BlogPostPage() {
 
       <div className="prose prose-lg mt-10 max-w-none text-foreground">
         <p className="text-lg leading-relaxed text-muted-foreground">
-          Let's face it: throwing money at Google Ads or Facebook to drive more traffic is expensive. The real goldmine isn't <em>more</em> visitors — it's converting the visitors you already have.
+          Let's face it: throwing money at Google Ads or Facebook to drive more traffic is expensive. The real goldmine isn't <em>more</em> visitors  it's converting the visitors you already have.
         </p>
         <p className="mt-4 leading-relaxed">
-          According to recent data, the average e-commerce conversion rate hovers around 2.5% to 3%. By implementing the specific psychological and technical tweaks below, brands regularly jump to 4.2% or higher — a <strong>40% increase</strong>.
+          According to recent data, the average e-commerce conversion rate hovers around 2.5% to 3%. By implementing the specific psychological and technical tweaks below, brands regularly jump to 4.2% or higher  a <strong>40% increase</strong>.
         </p>
         <p className="mt-4 leading-relaxed">Here is the exact 7-step roadmap to turning browsers into buyers.</p>
 
-        <h2 className="mt-10 text-2xl font-bold">1. Kill "Analysis Paralysis" with Micro-Commits</h2>
+        <h2 className="mt-10 text-xl font-bold">1. Kill "Analysis Paralysis" with Micro-Commits</h2>
         <p className="mt-3 leading-relaxed">
           The biggest reason people leave is fear of making the wrong choice. When you show a user 10 products and a huge "Add to Cart" button, their brain short-circuits.
         </p>
@@ -63,7 +63,7 @@ function BlogPostPage() {
           The result: Humans hate losing progress. Once they click "View Options," they are 3x more likely to buy.
         </blockquote>
 
-        <h2 className="mt-10 text-2xl font-bold">2. Social Proof at the Exact Moment of Doubt</h2>
+        <h2 className="mt-10 text-xl font-bold">2. Social Proof at the Exact Moment of Doubt</h2>
         <p className="mt-3 leading-relaxed">
           Reviews are great, but timing is everything. Showing a 5-star review on the homepage does nothing for a user on the checkout page.
         </p>
@@ -74,7 +74,7 @@ function BlogPostPage() {
           <li><strong>Real user photos:</strong> Text reviews are fine; photos of strangers using the product increase conversions by 62% (PowerReviews data).</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">3. Eliminate "Sticker Shock" (Use the Toll Booth Tactic)</h2>
+        <h2 className="mt-10 text-xl font-bold">3. Eliminate "Sticker Shock" (Use the Toll Booth Tactic)</h2>
         <p className="mt-3 leading-relaxed">
           Unexpected shipping costs are the #1 reason for cart abandonment (Baymard Institute). If you add a $5.99 shipping fee at the last second, the user feels tricked.
         </p>
@@ -84,7 +84,7 @@ function BlogPostPage() {
           <li><strong>Toll booths:</strong> If you can't offer free shipping, show the total price <em>including</em> tax and shipping on the product page before they click "Add to Cart."</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">4. The "Trust Layer" Overhaul (No One Trusts a .PNG)</h2>
+        <h2 className="mt-10 text-xl font-bold">4. The "Trust Layer" Overhaul (No One Trusts a .PNG)</h2>
         <p className="mt-3 leading-relaxed">
           Most e-commerce sites lose 20% of their conversions because the payment page looks like it was made in 2015.
         </p>
@@ -95,24 +95,24 @@ function BlogPostPage() {
           <li><strong>Multiple payment icons:</strong> Show Klarna, PayPal, Apple Pay, and Shop Pay. Users convert faster when they see their preferred wallet.</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">5. The "Abandoned Cart" Sequence (The 3-Email Winback)</h2>
+        <h2 className="mt-10 text-xl font-bold">5. The "Abandoned Cart" Sequence (The 3-Email Winback)</h2>
         <p className="mt-3 leading-relaxed">
           Only 30% of people who abandon a cart will buy within 24 hours if left alone. A 3-email sequence recovers 15-20% of those lost sales.
         </p>
         <p className="mt-3 leading-relaxed">
-          <strong>Email 1 (1 hour later):</strong> <em>Subject: Forgot something?</em> — Gentle reminder. No discount. Just a link back to the cart.
+          <strong>Email 1 (1 hour later):</strong> <em>Subject: Forgot something?</em>  Gentle reminder. No discount. Just a link back to the cart.
         </p>
         <p className="mt-3 leading-relaxed">
-          <strong>Email 2 (24 hours later):</strong> <em>Subject: Your cart is about to expire.</em> — Urgency: "We can't hold these items forever." Still no discount — trust your value.
+          <strong>Email 2 (24 hours later):</strong> <em>Subject: Your cart is about to expire.</em>  Urgency: "We can't hold these items forever." Still no discount  trust your value.
         </p>
         <p className="mt-3 leading-relaxed">
-          <strong>Email 3 (48 hours later):</strong> <em>Subject: Here's 10% off to finish up.</em> — Discount code. Final chance.
+          <strong>Email 3 (48 hours later):</strong> <em>Subject: Here's 10% off to finish up.</em>  Discount code. Final chance.
         </p>
         <blockquote className="mt-4 border-l-4 border-primary pl-4 italic text-muted-foreground">
           The math: If you have 1,000 abandoned carts at $50 AOV, recovering 15% = $7,500 recovered monthly for zero ad spend.
         </blockquote>
 
-        <h2 className="mt-10 text-2xl font-bold">6. Optimize for Mobile Thumbs (Not Desktop Fingers)</h2>
+        <h2 className="mt-10 text-xl font-bold">6. Optimize for Mobile Thumbs (Not Desktop Fingers)</h2>
         <p className="mt-3 leading-relaxed">
           With 70% of traffic on mobile but only 40% of conversions, your mobile layout is broken.
         </p>
@@ -123,17 +123,17 @@ function BlogPostPage() {
           <li><strong>Tap-to-call support:</strong> On the contact page, make the phone number tappable. Users trust you more when they can call easily.</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">7. The "Post-Purchase" Upsell (The 40% Increase Loophole)</h2>
+        <h2 className="mt-10 text-xl font-bold">7. The "Post-Purchase" Upsell (The 40% Increase Loophole)</h2>
         <p className="mt-3 leading-relaxed">
-          You don't just want a 40% increase in <em>initial</em> conversions — you want a 40% increase in AOV (Average Order Value).
+          You don't just want a 40% increase in <em>initial</em> conversions  you want a 40% increase in AOV (Average Order Value).
         </p>
         <p className="mt-3 leading-relaxed"><strong>The Fix:</strong> The Thank You page is your most valuable real estate.</p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
-          <li><strong>One-click upsells:</strong> After they buy the blender, offer the travel lid for $9.99. No friction — card is already saved.</li>
+          <li><strong>One-click upsells:</strong> After they buy the blender, offer the travel lid for $9.99. No friction  card is already saved.</li>
           <li><strong>"Complete the set":</strong> "Customers who bought this also bought the charging dock."</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">The 40% Calculator (What this looks like in reality)</h2>
+        <h2 className="mt-10 text-xl font-bold">The 40% Calculator (What this looks like in reality)</h2>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
@@ -156,7 +156,7 @@ function BlogPostPage() {
           You just made an extra $5,400 per month without spending a dime on new ads.
         </p>
 
-        <h2 className="mt-10 text-2xl font-bold">Where to start today</h2>
+        <h2 className="mt-10 text-xl font-bold">Where to start today</h2>
         <p className="mt-3 leading-relaxed">Don't try all 7 at once. Pick two:</p>
         <ol className="mt-3 list-decimal space-y-2 pl-6 leading-relaxed">
           <li><strong>Fix your mobile checkout</strong> (remove unnecessary form fields).</li>

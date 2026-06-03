@@ -26,7 +26,7 @@ function XIcon({ className }: { className?: string }) {
 export function Footer() {
   return (
     <footer className="border-t border-border bg-gradient-soft">
-      <div className="mx-auto max-w-7xl px-6 py-16">
+      <div className="section-body mx-auto max-w-7xl px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link to="/" className="inline-flex items-center">

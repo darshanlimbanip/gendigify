@@ -17,12 +17,12 @@ export function ServiceDetail(p: ServiceDetailProps) {
   return (
     <>
       <section className="bg-gradient-hero">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 section-hero lg:grid-cols-2">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-medium text-primary">
               <p.Icon className="h-3.5 w-3.5" /> {p.eyebrow}
             </span>
-            <h1 className="mt-5 text-5xl font-bold leading-[1.05] md:text-6xl">
+            <h1 className="mt-5 text-4xl font-bold leading-[1.05] md:text-5xl">
               {p.title} <span className="text-gradient">{p.highlight}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">{p.description}</p>
@@ -42,11 +42,10 @@ export function ServiceDetail(p: ServiceDetailProps) {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20">
+      <section className="section-body mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-wider text-primary">What you get</span>
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">A complete solution, end to end.</h2>
+            <h2 className="text-2xl font-bold md:text-3xl">A complete solution, end to end.</h2>
             <p className="mt-4 text-muted-foreground">
               Every engagement includes strategy, design, engineering and post-launch support so you can focus on running your business.
             </p>
@@ -62,17 +61,16 @@ export function ServiceDetail(p: ServiceDetailProps) {
         </div>
       </section>
 
-      <section className="bg-gradient-soft py-20">
+      <section className="section-body bg-gradient-soft">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-sm font-semibold uppercase tracking-wider text-primary">Our process</span>
-            <h2 className="mt-3 text-4xl font-bold">How we work</h2>
+            <h2 className="text-3xl font-bold">How we work</h2>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {p.process.map((step) => (
               <div key={step.step} className="rounded-2xl border border-border bg-card p-7 shadow-card">
                 <div className="text-4xl font-bold text-gradient">{step.step}</div>
-                <h4 className="mt-3 text-lg font-semibold">{step.title}</h4>
+                <h4 className="mt-3 text-base font-semibold">{step.title}</h4>
                 <p className="mt-2 text-sm text-muted-foreground">{step.desc}</p>
               </div>
             ))}
@@ -80,10 +78,9 @@ export function ServiceDetail(p: ServiceDetailProps) {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20">
+      <section className="section-body mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Tech we love</span>
-          <h2 className="mt-3 text-3xl font-bold md:text-4xl">Built with the best tools for the job</h2>
+          <h2 className="text-2xl font-bold md:text-3xl">Built with the best tools for the job</h2>
         </div>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           {p.techs.map((t) => (
@@ -94,9 +91,9 @@ export function ServiceDetail(p: ServiceDetailProps) {
         </div>
       </section>
 
-      <section className="px-6 pb-24">
+      <section className="section-body px-6">
         <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-primary p-10 text-center shadow-glow md:p-16">
-          <h2 className="text-3xl font-bold text-primary-foreground md:text-4xl">Ready to get started?</h2>
+          <h2 className="text-2xl font-bold text-primary-foreground md:text-3xl">Ready to get started?</h2>
           <p className="mx-auto mt-3 max-w-xl text-primary-foreground/85">
             Book a free 30-minute discovery call. We'll listen to your needs and share how we can help.
           </p>

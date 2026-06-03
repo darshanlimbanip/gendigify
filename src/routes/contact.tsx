@@ -8,10 +8,10 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact GenDigify — Let's Build Together" },
+      { title: "Contact GenDigify  Let's Build Together" },
       { name: "description", content: "Get in touch with GenDigify. Tell us about your project and we'll respond within 24 hours." },
       { property: "og:title", content: "Contact GenDigify" },
-      { property: "og:description", content: "Tell us about your project — we'll respond within 24 hours." },
+      { property: "og:description", content: "Tell us about your project  we'll respond within 24 hours." },
       { property: "og:image", content: contactOgImage },
       { property: "og:image:alt", content: "Get in touch with GenDigify" },
       { name: "twitter:image", content: contactOgImage },
@@ -58,9 +58,8 @@ function ContactPage() {
   return (
     <>
       <section className="bg-gradient-hero">
-        <div className="mx-auto max-w-5xl px-6 py-20 text-center md:py-28">
-          <span className="text-sm font-semibold uppercase tracking-wider text-primary">Contact</span>
-          <h1 className="mt-3 text-5xl font-bold md:text-6xl">
+        <div className="mx-auto max-w-5xl px-6 section-hero text-center">
+          <h1 className="text-4xl font-bold md:text-5xl">
             Let's build something <span className="text-gradient">brilliant</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
@@ -69,10 +68,10 @@ function ContactPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-20">
+      <section className="section-body mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <h2 className="text-2xl font-bold">Reach out directly</h2>
+            <h2 className="text-xl font-bold">Reach out directly</h2>
             <p className="mt-3 text-muted-foreground">
               Prefer email or a quick call? Here are the fastest ways to reach our team.
             </p>
@@ -119,10 +118,10 @@ function ContactPage() {
                 }
               }}
             >
-              <h2 className="text-2xl font-bold">Send a message</h2>
+              <h2 className="text-xl font-bold">Send a message</h2>
               {status === "success" && (
                 <p className="mt-4 rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 text-sm text-foreground" role="status">
-                  Thanks — your message was sent. We'll get back to you within 24 hours.
+                  Thanks  your message was sent. We'll get back to you within 24 hours.
                 </p>
               )}
               {status === "error" && errorMessage && (
@@ -184,7 +183,7 @@ function ContactPage() {
                   value={form.message}
                   onChange={update("message")}
                   disabled={status === "submitting"}
-                  placeholder="Tell us about your project, goals and timeline…"
+                  placeholder="Tell us about your project, goals and timelineâ€¦"
                   className="w-full rounded-xl border border-input bg-background px-4 py-3 text-sm outline-none transition-smooth focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:opacity-60"
                 />
               </div>
@@ -203,10 +202,10 @@ function ContactPage() {
                 {status === "submitting" ? (
                   <>
                     <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
-                    Sending…
+                    Sendingâ€¦
                   </>
                 ) : status === "success" ? (
-                  "Message sent ✓"
+                  "Message sent âœ“"
                 ) : (
                   <>
                     Send Message <Send className="h-4 w-4" />

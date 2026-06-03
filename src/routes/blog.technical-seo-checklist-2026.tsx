@@ -5,11 +5,11 @@ import blog3 from "@/assets/blog-3.jpg";
 export const Route = createFileRoute("/blog/technical-seo-checklist-2026")({
   head: () => ({
     meta: [
-      { title: "Technical SEO in 2026: A Practical Checklist — GenDigify" },
+      { title: "Technical SEO in 2026: A Practical Checklist  GenDigify" },
       {
         name: "description",
         content:
-          "AI-ready crawling, structured data, crawl budget, SGE signals, Core Web Vitals, JavaScript SEO, and privacy — a practical technical SEO checklist for 2026.",
+          "AI-ready crawling, structured data, crawl budget, SGE signals, Core Web Vitals, JavaScript SEO, and privacy  a practical technical SEO checklist for 2026.",
       },
       { property: "og:title", content: "Technical SEO in 2026: A Practical Checklist" },
       {
@@ -25,14 +25,14 @@ export const Route = createFileRoute("/blog/technical-seo-checklist-2026")({
 
 function BlogPostPage() {
   return (
-    <article className="mx-auto max-w-3xl px-6 py-16 md:py-24">
+    <article className="section-body mx-auto max-w-3xl px-6">
       <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-primary">
         <ArrowLeft className="h-4 w-4" /> Back to blog
       </Link>
 
       <header className="mt-6">
         <span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">SEO</span>
-        <h1 className="mt-4 text-4xl font-bold leading-tight md:text-5xl">
+        <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
           Technical SEO in 2026: A Practical Checklist (Beyond the Basics)
         </h1>
         <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
@@ -51,28 +51,28 @@ function BlogPostPage() {
 
       <div className="prose prose-lg mt-10 max-w-none text-foreground">
         <p className="text-lg leading-relaxed text-muted-foreground">
-          If you think technical SEO died when Google rolled out SGE (Search Generative Experience) or when ChatGPT started browsing the web—think again. In fact,{" "}
+          If you think technical SEO died when Google rolled out SGE (Search Generative Experience) or when ChatGPT started browsing the webthink again. In fact,{" "}
           <strong>technical SEO in 2026 is harder than ever.</strong>
         </p>
         <p className="mt-4 leading-relaxed">
           AI overviews now occupy much of above-the-fold real estate. Voice and conversational queries blur together. Crawl budget and rendering queues reward clean, authoritative sites. To win in 2026, you need an{" "}
-          <strong>intelligent, AI-ready, privacy-aware infrastructure</strong>—not just a fast homepage.
+          <strong>intelligent, AI-ready, privacy-aware infrastructure</strong>not just a fast homepage.
         </p>
         <p className="mt-4 leading-relaxed">Here is a practical, no-fluff checklist you can run with your team.</p>
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">1. The “AI crawl” audit (how bots read you now)</h2>
+        <h2 className="mt-10 text-xl font-bold">1. The â€œAI crawlâ€ audit (how bots read you now)</h2>
         <p className="mt-3 leading-relaxed">
           Googlebot behaves less like a simple spider and more like a reasoning engine: it executes JavaScript more thoroughly and weighs{" "}
           <strong>semantic relevance</strong>, not just raw link counts.
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>
-            <strong>Core Web Vitals:</strong> Treat LCP, INP, and CLS as product metrics—INP replaced FID as the responsiveness signal; fix long tasks and input delay first.
+            <strong>Core Web Vitals:</strong> Treat LCP, INP, and CLS as product metricsINP replaced FID as the responsiveness signal; fix long tasks and input delay first.
           </li>
           <li>
-            <strong>Search Console experiments:</strong> Use reports that show how rich results, page experience, and indexing respond to template changes—not vanity green ticks alone.
+            <strong>Search Console experiments:</strong> Use reports that show how rich results, page experience, and indexing respond to template changesnot vanity green ticks alone.
           </li>
           <li>
             <strong>Bot policy:</strong> Decide deliberately which AI crawlers may use your content; document rules in <code className="rounded bg-muted px-1">robots.txt</code> and keep them aligned with your licensing stance.
@@ -84,9 +84,9 @@ function BlogPostPage() {
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">2. Structured data 3.0 (graphs, not keyword stuffing)</h2>
+        <h2 className="mt-10 text-xl font-bold">2. Structured data 3.0 (graphs, not keyword stuffing)</h2>
         <p className="mt-3 leading-relaxed">
-          Schema is how you disambiguate entities for search and assistants. Invest in <strong>JSON-LD</strong> that matches your real pages—products, articles, FAQs, videos, organization—rather than generic templates.
+          Schema is how you disambiguate entities for search and assistants. Invest in <strong>JSON-LD</strong> that matches your real pagesproducts, articles, FAQs, videos, organizationrather than generic templates.
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>
@@ -96,22 +96,22 @@ function BlogPostPage() {
             <strong>Speakable / video:</strong> Mark sections that should be read aloud; for video, use clip-oriented metadata where you publish short-form.
           </li>
           <li>
-            <strong>Validate ruthlessly:</strong> Run Rich Results tests and fix warnings—they often predict indexing issues before traffic moves.
+            <strong>Validate ruthlessly:</strong> Run Rich Results tests and fix warningsthey often predict indexing issues before traffic moves.
           </li>
         </ul>
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">3. Crawl efficiency and budget hygiene</h2>
+        <h2 className="mt-10 text-xl font-bold">3. Crawl efficiency and budget hygiene</h2>
         <p className="mt-3 leading-relaxed">
           Thin URLs, endless parameters, and legacy faceted navigation burn crawl budget. If search engines spend cycles on junk, <strong>money pages wait in line</strong>.
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>
-            <strong>Audit “crawl waste”:</strong> In Search Console, find low-value indexed patterns; consolidate, canonicalise, <code className="rounded bg-muted px-1">noindex</code>, or return <code className="rounded bg-muted px-1">410 Gone</code> where appropriate.
+            <strong>Audit â€œcrawl wasteâ€:</strong> In Search Console, find low-value indexed patterns; consolidate, canonicalise, <code className="rounded bg-muted px-1">noindex</code>, or return <code className="rounded bg-muted px-1">410 Gone</code> where appropriate.
           </li>
           <li>
-            <strong>Sitemaps that match reality:</strong> Ship sitemaps that reflect your publishing cadence—fresh content should surface quickly; stale URLs should not linger forever.
+            <strong>Sitemaps that match reality:</strong> Ship sitemaps that reflect your publishing cadencefresh content should surface quickly; stale URLs should not linger forever.
           </li>
           <li>
             <strong>Modern transport:</strong> HTTP/3 (QUIC) reduces connection overhead for both users and crawlers on supported stacks.
@@ -120,7 +120,7 @@ function BlogPostPage() {
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">4. Generative and AI-overview readiness</h2>
+        <h2 className="mt-10 text-xl font-bold">4. Generative and AI-overview readiness</h2>
         <p className="mt-3 leading-relaxed">
           A page can rank in traditional results yet still lose visibility when answers are synthesised elsewhere. <strong>Attribution, clarity, and unique evidence</strong> matter.
         </p>
@@ -132,13 +132,13 @@ function BlogPostPage() {
             <strong>Primary sources:</strong> Original data, first-party research, and transparent methodology beat generic rewrites.
           </li>
           <li>
-            <strong>People signals:</strong> Real bylines, credentials, and editorial standards reinforce trust—especially where “perspectives” style surfaces appear.
+            <strong>People signals:</strong> Real bylines, credentials, and editorial standards reinforce trustespecially where â€œperspectivesâ€ style surfaces appear.
           </li>
         </ul>
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">5. Core Web Vitals: interaction and stability</h2>
+        <h2 className="mt-10 text-xl font-bold">5. Core Web Vitals: interaction and stability</h2>
         <p className="mt-3 leading-relaxed">Speed is table stakes; <strong>stability during interaction</strong> decides whether users (and signals) trust the UI.</p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>
@@ -154,13 +154,13 @@ function BlogPostPage() {
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">6. International and multimodal basics</h2>
+        <h2 className="mt-10 text-xl font-bold">6. International and multimodal basics</h2>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>
             <strong>Locales:</strong> Use precise <code className="rounded bg-muted px-1">hreflang</code> (including regional variants) only where you truly ship alternate content.
           </li>
           <li>
-            <strong>Video and images:</strong> Provide transcripts, chapters, and meaningful alt text—visual search treats thumbnails as first-class assets.
+            <strong>Video and images:</strong> Provide transcripts, chapters, and meaningful alt textvisual search treats thumbnails as first-class assets.
           </li>
           <li>
             <strong>Local relevance:</strong> Where you operate physically, keep NAP and structured location data consistent everywhere you appear.
@@ -169,34 +169,34 @@ function BlogPostPage() {
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">7. JavaScript SEO: avoid the framework trap</h2>
+        <h2 className="mt-10 text-xl font-bold">7. JavaScript SEO: avoid the framework trap</h2>
         <p className="mt-3 leading-relaxed">
           Client-only shells delay meaningful HTML. Prefer <strong>server rendering or static generation</strong> for indexable routes, stream critical content early, and prove with logs what crawlers actually receive.
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>Ship HTML that contains your primary copy without waiting on a second hydration wave.</li>
-          <li>Measure real payloads on 4G—not just lab Lighthouse on cable.</li>
+          <li>Measure real payloads on 4Gnot just lab Lighthouse on cable.</li>
           <li>Regression-test rendering when you upgrade frameworks or edge runtimes.</li>
         </ul>
 
         <hr className="my-10 border-border" />
 
-        <h2 className="mt-10 text-2xl font-bold">8. Privacy, consent, and tags</h2>
+        <h2 className="mt-10 text-xl font-bold">8. Privacy, consent, and tags</h2>
         <p className="mt-3 leading-relaxed">
-          Consent and tag governance affect what you can measure—and sometimes <strong>what you can ship to certain regions</strong>. Treat CMP configuration as part of SEO release checklists.
+          Consent and tag governance affect what you can measureand sometimes <strong>what you can ship to certain regions</strong>. Treat CMP configuration as part of SEO release checklists.
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-relaxed">
           <li>Load marketing tags after consent where law requires it; document default-deny paths.</li>
           <li>Audit third-party weight quarterly; every tag is a performance and security dependency.</li>
-          <li>Keep server logs and Search Console export snapshots when you change policies—debugging is easier with receipts.</li>
+          <li>Keep server logs and Search Console export snapshots when you change policiesdebugging is easier with receipts.</li>
         </ul>
 
-        <h2 className="mt-10 text-2xl font-bold">Final thought</h2>
+        <h2 className="mt-10 text-xl font-bold">Final thought</h2>
         <p className="mt-3 leading-relaxed">
           Technical SEO in 2026 is <strong>infrastructure engineering</strong>: crawl paths, structured data, rendering, international rules, privacy, and performance form one system. Run this checklist monthly; small regressions compound quickly.
         </p>
         <p className="mt-4 leading-relaxed">
-          <strong>Need help prioritising?</strong> Start with crawl waste, indexable HTML for money pages, and schema that matches reality—then iterate on CWV and consent-aware analytics.
+          <strong>Need help prioritising?</strong> Start with crawl waste, indexable HTML for money pages, and schema that matches realitythen iterate on CWV and consent-aware analytics.
         </p>
       </div>
     </article>
